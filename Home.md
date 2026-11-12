@@ -1,30 +1,6 @@
-DiceLib (mod id `dicelib`) is a library of building blocks for NeoForge 1.21.1 mods: who an ability reaches, damage and projectiles, taking control of mobs, knockback, zones, healing, dashes and teleports, props, timing, effects and player animations, spoken lines and dialogue, holograms and mob panels, a command framework and body parts. It adds no content of its own. It needs PlayerAnimationLib and GeckoLib, and nothing else.
+DiceLib is a library mod for NeoForge 1.21.1. Start with [Setup](Setup), or find what you need below.
 
-The examples are written for an imaginary mod called `mymod`. The full example classes are in DiceLib's `examples` source set, where the build compiles them, and `docs/build_guide.py` copies them into these pages. The short snippets are not compiled by the build. If the guide and the code disagree, trust the code.
-
-## Where to start
-
-| Goal | Read |
-|---|---|
-| add DiceLib to a mod | [Setup](Setup) |
-| hit, push or heal things from an ability | [Targeting](Targeting), [Damage](Damage), [Knockback](Knockback), [Healing](Healing) |
-| put something on screen or in the world | [Props](Props), [Effects and Animations](Effects-and-Animations), [Holograms](Holograms) |
-| make a character talk | [Dialogue](Dialogue) |
-| change how DiceLib's UI looks, or draw it yourself | [Looks and Custom UIs](Looks-and-Custom-UIs) |
-
-Press `/` on the site to search every section.
-
-## Every note
-
-| Group | Notes |
-|---|---|
-| Start here | [Setup](Setup) |
-| Combat | [Targeting](Targeting) · [Knockback](Knockback) · [Zones](Zones) · [Damage](Damage) · [Healing](Healing) |
-| Building blocks | [Movement](Movement) · [Props](Props) · [Timing and State](Timing-and-State) · [Effects and Animations](Effects-and-Animations) · [Body Parts](Body-Parts) |
-| Talk and menus | [Dialogue](Dialogue) · [Holograms](Holograms) · [Looks and Custom UIs](Looks-and-Custom-UIs) |
-| Commands | [Command Framework](Command-Framework) |
-
-## Find it fast
+## Find it
 
 | Task | Note |
 |---|---|
@@ -50,7 +26,7 @@ Press `/` on the site to search every section.
 | write a conversation with choices that run code | [Dialogue › Dialogue trees](Dialogue#dialogue-trees) |
 | put a player's name or one of your own values into a line | [Dialogue › Placeholders](Dialogue#placeholders) |
 | put a menu in the world that only some players see or press | [Holograms](Holograms) |
-| make a menu close by itself, or when a condition stops holding | [Holograms › Going away on its own](Holograms#going-away-on-its-own) |
+| make a menu close by itself, or when a condition stops holding | [Holograms › Removal](Holograms#removal) |
 | show a panel tied to a mob, with its health | [Holograms › Mob panels](Holograms#mob-panels) |
 | restyle subtitles, dialogue, holograms and mob panels | [Looks and Custom UIs › Looks](Looks-and-Custom-UIs#looks) |
 | draw a hologram, mob panel, dialogue or line with your own code | [Looks and Custom UIs › Custom UIs](Looks-and-Custom-UIs#custom-uis) |
